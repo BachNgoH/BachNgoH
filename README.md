@@ -18,7 +18,6 @@ I'm an undergraduate student passionate about **Machine Learning**, **AI Enginee
 
 - 🔭 Working on **AI-powered education platforms** and **automated accounting systems**
 - 🌱 Learning **LLMs**, **RAG architectures**, and **scalable ML systems**
-- 💼 Open to **Founding Engineer** roles and technical leadership opportunities
 - 📫 Reach me at **nlmbao2015@gmail.com**
 
 ---
